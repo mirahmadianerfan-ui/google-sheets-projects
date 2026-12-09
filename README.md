@@ -25,3 +25,9 @@ A Google Sheets project designed to track daily habits, monitor progress, and or
 I am a Computer Engineering student interested in programming, technology, and software development. I am continuously learning and building practical projects to improve my technical skills.
 
 More projects will be added as I continue learning.
+
+### Project Link
+
+[View Daily Habit Tracker]([https://docs.google.com/spreadsheets/d/1PB4N4dlkQhynhbEATCHEnUc-5E5VHRxx9i5iLv-4Kbc/edit?usp=sharing](https://docs.google.com/spreadsheets/d/1PB4N4dlkQhynhbEATCHEnUc-5E5VHRxx9i5iLv-4Kbc/edit?usp=sharing))
+
+**Project Status:** Completed
