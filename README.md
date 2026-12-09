@@ -31,3 +31,15 @@ More projects will be added as I continue learning.
 [View Daily Habit Tracker]([https://docs.google.com/spreadsheets/d/1PB4N4dlkQhynhbEATCHEnUc-5E5VHRxx9i5iLv-4Kbc/edit?usp=sharing](https://docs.google.com/spreadsheets/d/1PB4N4dlkQhynhbEATCHEnUc-5E5VHRxx9i5iLv-4Kbc/edit?usp=sharing))
 
 **Project Status:** Completed
+
+
+## Project Screenshots
+
+### Overview
+![Daily Tracker Overview](daily-habit-tracker-overview.png)
+
+### Daily Habits
+![Daily Habits Tracking](daily-habit-tracker-habits.png)
+
+## Project Link
+[Open Daily Habit Tracker]([https://docs.google.com/spreadsheets/d/1PB4N4dlkQhynhbEATCHEnUc-5E5VHRxx9i5iLv-4Kbc/edit?usp=sharing](https://docs.google.com/spreadsheets/d/1PB4N4dlkQhynhbEATCHEnUc-5E5VHRxx9i5iLv-4Kbc/edit?usp=sharing)
