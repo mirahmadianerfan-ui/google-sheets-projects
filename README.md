@@ -1,26 +1,27 @@
 # Google Sheets Projects
 
-Welcome to my Google Sheets portfolio!
+Welcome to my Google Sheets projects repository!
 
-This repository contains my practical work and projects related to Google Sheets, data management, data analysis, and visualization.
+This repository contains practical projects and experiments created using Google Sheets. My goal is to improve my skills in data organization, spreadsheet automation, data analysis, and problem-solving.
 
-## Topics Covered
+## Projects
 
-- Spreadsheet Formulas and Functions
-- Data Organization and Management
-- Data Analysis
-- Charts and Data Visualization
-- Dashboard Development
+### 1. Daily Habit Tracker
+A Google Sheets project designed to track daily habits, monitor progress, and organize personal goals.
 
-## Tools
+**Features:**
+- Daily habit tracking
+- Progress monitoring
+- Organized data management
+- Simple and user-friendly layout
+
+## Skills & Tools
 - Google Sheets
-- Microsoft Excel
+- Spreadsheet Design
+- Data Organization
+- Basic Data Analysis
 
 ## About Me
+I am a Computer Engineering student interested in programming, technology, and software development. I am continuously learning and building practical projects to improve my technical skills.
 
-I'm a Computer Engineering student interested in programming, data analysis, and software development.
-
-This repository will be continuously updated as I learn new skills and work on new projects.
-
----
-**Learning, Building & Improving.**
+More projects will be added as I continue learning.
